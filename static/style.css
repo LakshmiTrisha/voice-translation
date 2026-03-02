@@ -1,0 +1,46 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: skyblue;
+    padding-top: 50px;
+}
+
+h1 {
+    color: #333;
+}
+
+textarea {
+    width: 60%;
+    height: 100px;
+    padding: 10px;
+    font-size: 16px;
+}
+
+select, button {
+    padding: 10px 15px;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+#output {
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #222;
+    text-align: center;   /* 🔥 This centers output */
+}
+
+audio {
+    margin-top: 20px;
+}
